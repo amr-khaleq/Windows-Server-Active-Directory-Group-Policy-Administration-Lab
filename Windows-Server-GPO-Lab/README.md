@@ -26,26 +26,28 @@ Organizational units for Computers, Domain Controllers, Finance, HR, IT, Sales, 
 
 ## Screenshot order
 
-| # | File | Shows |
-|---|------|-------|
-| 01 | 01-aduc-ou-structure-and-security-groups.jpg | OU tree and the department security groups |
-| 02 | 02-domain-password-policy.jpg | Default Domain Policy password settings |
-| 03 | 03-domain-account-lockout-policy.jpg | Account lockout settings |
-| 04 | 04-sales-ou-linked-gpos-and-new-gpo.jpg | Sales OU linked GPOs and creating a new GPO |
-| 05 | 05-disable-control-panel-enabled.jpg | Prohibit access to Control Panel and PC settings |
-| 06 | 06-disable-cmd-links-and-hr-security-filtering.jpg | Disable CMD links and HR-Security filtering |
-| 07 | 07-removable-storage-deny-settings.jpg | Removable Storage Access deny settings |
-| 08 | 08-disable-usb-storage-delegation.jpg | Disable USB Storage delegation and security settings |
-| 09 | 09-remove-run-menu-enabled.jpg | Remove Run menu from Start Menu |
-| 10 | 10-remove-clock-enabled.jpg | Remove Clock from the notification area |
-| 11 | 11-remove-properties-enabled.jpg | Remove Properties from the Computer icon menu |
-| 12 | 12-remove-task-manager-enabled.jpg | Remove Task Manager |
-| 13 | 13-enable-screen-saver-enabled.jpg | Enable screen saver |
-| 14 | 14-screen-saver-timeout-900.jpg | Screen saver timeout, 900 seconds |
-| 15 | 15-password-protect-screen-saver-enabled.jpg | Password protect the screen saver |
-| 16 | 16-logon-script-calc-bat-file.jpg | Calc.bat on the shared volume |
-| 17 | 17-logon-script-assigned-in-gpo.jpg | Logon script assigned in the Calc login GPO |
-| 18 | 18-client-gpupdate-success.jpg | gpupdate on the Windows 10 client |
-| 19 | 19-client-command-prompt-blocked.jpg | Command prompt blocked by policy |
-| 20 | 20-client-restrictions-dialog.jpg | Restrictions dialog on a blocked action |
-| 21 | 21-client-account-locked-out.jpg | Account locked out after bad passwords |
+Each file carries a numeric upload prefix, then the two-digit step number, then the description. Follow the two-digit step number for the intended order.
+
+| Step | File | Shows |
+|------|------|-------|
+| 01 | 9-01-aduc-ou-structure-and-security-groups.jpg | OU tree and the department security groups |
+| 02 | 4-02-domain-password-policy.jpg | Default Domain Policy password settings |
+| 03 | 5-03-domain-account-lockout-policy.jpg | Account lockout settings |
+| 04 | 6-04-sales-ou-linked-gpos-and-new-gpo.jpg | Sales OU linked GPOs and creating a new GPO |
+| 05 | 7-05-disable-control-panel-enabled.jpg | Prohibit access to Control Panel and PC settings |
+| 06 | 8-06-disable-cmd-links-and-hr-security-filtering.jpg | Disable CMD links and HR-Security filtering |
+| 07 | 10-07-removable-storage-deny-settings.jpg | Removable Storage Access deny settings |
+| 08 | 11-08-disable-usb-storage-delegation.jpg | Disable USB Storage delegation and security settings |
+| 09 | 12-09-remove-run-menu-enabled.jpg | Remove Run menu from Start Menu |
+| 10 | 13-10-remove-clock-enabled.jpg | Remove Clock from the notification area |
+| 11 | 14-11-remove-properties-enabled.jpg | Remove Properties from the Computer icon menu |
+| 12 | 15-12-remove-task-manager-enabled.jpg | Remove Task Manager |
+| 13 | 16-13-enable-screen-saver-enabled.jpg | Enable screen saver |
+| 14 | 17-14-screen-saver-timeout-900.jpg | Screen saver timeout, 900 seconds |
+| 15 | 18-15-password-protect-screen-saver-enabled.jpg | Password protect the screen saver |
+| 16 | 19-16-logon-script-calc-bat-file.jpg | Calc.bat on the shared volume |
+| 17 | 20-17-logon-script-assigned-in-gpo.jpg | Logon script assigned in the Calc login GPO |
+| 18 | 21-18-client-gpupdate-success.jpg | gpupdate on the Windows 10 client |
+| 19 | 22-19-client-command-prompt-blocked.jpg | Command prompt blocked by policy |
+| 20 | 23-20-client-restrictions-dialog.jpg | Restrictions dialog on a blocked action |
+| 21 | 24-21-client-account-locked-out.jpg | Account locked out after bad passwords |
