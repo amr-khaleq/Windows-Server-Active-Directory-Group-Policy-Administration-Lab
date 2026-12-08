@@ -1,6 +1,6 @@
 # Windows Server GPO Lab
 
-Screenshots from a Group Policy lab on **Windows Server 2022** (domain `AMR.LOCAL`, domain controller `PDC.AMR.LOCAL`) with a Windows 10 client joined to the domain.
+Screenshots from a Group Policy lab on **Windows Server 2025** (domain `AMR.LOCAL`, domain controller `PDC.AMR.LOCAL`) with a Windows 10 client joined to the domain.
 
 ## What the lab covers
 
