@@ -18,7 +18,7 @@ OU and security group design, the domain-wide password and account lockout polic
 
 A GPO that pushes the desktop wallpaper from `\\PDC\bg.jpg` to the client, the setting that stops the background being changed, local Administrators membership by domain group, and the firewall being managed by Avast.
 
-Each folder README lists its screenshots in order, one line each.
+Screenshot files are numbered in the order they belong, and each folder README lists them in that order with one line each.
 
 ## Scope
 
