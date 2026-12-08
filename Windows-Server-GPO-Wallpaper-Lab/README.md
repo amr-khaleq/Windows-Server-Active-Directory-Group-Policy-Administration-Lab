@@ -4,7 +4,7 @@ Group Policy pushing a company desktop wallpaper to a domain-joined Windows 10 c
 
 ## Environment (read from the screenshots)
 
-- Domain controller: Windows Server 2022 in VMware Workstation, host name `PDC.AMR.LOCAL`, domain `AMR` (`AMR.LOCAL`), managed with Group Policy Management.
+- Domain controller: Windows Server 2025 in VMware Workstation, host name `PDC.AMR.LOCAL`, domain `AMR` (`AMR.LOCAL`), managed with Group Policy Management.
 - Client: Windows 10 x64 (10.0.19041.450) in VMware Workstation, domain-joined, session profile `ahmed.khalad`.
 - Wallpaper source: `\\PDC\bg.jpg`, a share on the domain controller.
 
