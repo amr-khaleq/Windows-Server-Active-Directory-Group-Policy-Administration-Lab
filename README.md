@@ -4,7 +4,7 @@ A Windows Server and Active Directory lab built in VMware Workstation: a domain 
 
 ## Lab environment
 
-- Domain controller: Windows Server 2022 in VMware Workstation, host name `PDC.AMR.LOCAL`, domain `AMR` (`AMR.LOCAL`)
+- Domain controller: Windows Server 2025 in VMware Workstation, host name `PDC.AMR.LOCAL`, domain `AMR` (`AMR.LOCAL`)
 - Client: Windows 10 x64 (10.0.19041.450) in VMware Workstation, joined to the domain
 - Built and documented with Active Directory Users and Computers and Group Policy Management
 
